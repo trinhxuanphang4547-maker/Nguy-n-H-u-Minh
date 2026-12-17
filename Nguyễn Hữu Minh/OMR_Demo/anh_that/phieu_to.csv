@@ -1,0 +1,5 @@
+﻿ma_phieu,ma_de,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20
+P01,DE01,A,C,B,D,A,B,C,D,A,C,D,B,A,C,B,D,A,B,C,D
+P02,DE01,B,D,A,C,,C,A,B,D,,A,C,D,B,B,C,A,D,B,A
+P03,DE01,A,c,B,D,a,B,C,D,A,C,d,B,A,C,b,D,A,B,C,D
+P04,DE01,A,C,B,D,A,BC,C,D,A,C,D,B,AD,C,B,D,A,B,CD,D

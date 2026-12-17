@@ -1,0 +1,494 @@
+{
+ "01_phieu_chuan_thang.jpg": {
+  "1": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "2": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "3": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "4": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "5": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "6": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "7": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "8": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "9": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "10": {
+   "trang_thai": "trong",
+   "phuong_an": null
+  },
+  "11": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "12": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "13": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "14": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "15": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "16": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "17": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "18": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "19": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "20": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  }
+ },
+ "02_phieu_nghieng.jpg": {
+  "1": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "2": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "3": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "4": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "5": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "6": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "7": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "8": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "9": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "10": {
+   "trang_thai": "trong",
+   "phuong_an": null
+  },
+  "11": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "12": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "13": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "14": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "15": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "16": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "17": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "18": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "19": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "20": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  }
+ },
+ "03_phieu_thieu_sang.jpg": {
+  "1": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "2": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "3": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "4": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "5": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "6": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "7": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "8": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "9": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "10": {
+   "trang_thai": "trong",
+   "phuong_an": null
+  },
+  "11": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "12": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "13": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "14": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "15": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "16": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "17": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "18": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "19": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "20": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  }
+ },
+ "04_phieu_to_mo.jpg": {
+  "1": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "2": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "3": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "4": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "5": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "6": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "7": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "8": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "9": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "10": {
+   "trang_thai": "trong",
+   "phuong_an": null
+  },
+  "11": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "12": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "13": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "14": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "15": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "16": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "17": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "18": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "19": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "20": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  }
+ },
+ "05_phieu_nghieng_thieu_sang_to_mo.jpg": {
+  "1": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "2": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "3": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "4": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "5": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "6": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "7": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "8": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "9": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "10": {
+   "trang_thai": "trong",
+   "phuong_an": null
+  },
+  "11": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "12": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "13": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "14": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "15": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "16": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "17": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "18": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "19": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "20": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  }
+ },
+ "06_phieu_to_2_o.jpg": {
+  "1": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "2": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "3": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "4": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "5": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "6": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "7": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "8": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "9": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "10": {
+   "trang_thai": "trong",
+   "phuong_an": null
+  },
+  "11": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "12": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "13": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "14": {
+   "trang_thai": "khong_chac",
+   "phuong_an": null
+  },
+  "15": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "16": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  },
+  "17": {
+   "trang_thai": "chac",
+   "phuong_an": "A"
+  },
+  "18": {
+   "trang_thai": "chac",
+   "phuong_an": "B"
+  },
+  "19": {
+   "trang_thai": "chac",
+   "phuong_an": "C"
+  },
+  "20": {
+   "trang_thai": "chac",
+   "phuong_an": "D"
+  }
+ }
+}

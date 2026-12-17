@@ -1,0 +1,25 @@
+﻿anh,ma_phieu,dieu_kien,tim_dinh,lat_180,dung_trang_thai,chot_sai,bo_sot_khong_chac,bao_khong_chac_thua,ghi_chu
+P01_bongdo_1.jpg,P01,bongdo,OK,,20,0,0,0,
+P02_bongdo_2.jpg,P02,bongdo,OK,,17,0,0,3,C7:A->khong_chac C8:B->khong_chac C9:D->khong_chac
+P03_bongdo_3.jpg,P03,bongdo,OK,,20,0,0,0,
+P04_bongdo_4.jpg,P04,bongdo,OK,,18,0,0,2,C9:A->khong_chac C10:C->khong_chac
+P01_denvang_1.jpg,P01,denvang,OK,,20,0,0,0,
+P02_denvang_2.jpg,P02,denvang,OK,,20,0,0,0,
+P03_denvang_3.jpg,P03,denvang,OK,,20,0,0,0,
+P04_denvang_4.jpg,P04,denvang,OK,,20,0,0,0,
+P01_nghieng_1.jpg,P01,nghieng,OK,,20,0,0,0,
+P02_nghieng_2.jpg,P02,nghieng,OK,,20,0,0,0,
+P03_nghieng_3.jpg,P03,nghieng,OK,,20,0,0,0,
+P04_nghieng_4.jpg,P04,nghieng,OK,,19,0,0,1,C2:C->khong_chac
+P01_nguoc_1.jpg,P01,nguoc,OK,co,20,0,0,0,
+P02_nguoc_2.jpg,P02,nguoc,OK,co,20,0,0,0,
+P03_nguoc_3.jpg,P03,nguoc,OK,co,20,0,0,0,
+P04_nguoc_4.jpg,P04,nguoc,OK,co,20,0,0,0,
+P01_thang_1.jpg,P01,thang,OK,,20,0,0,0,
+P02_thang_2.jpg,P02,thang,OK,,20,0,0,0,
+P03_thang_3.jpg,P03,thang,OK,,20,0,0,0,
+P04_thang_4.jpg,P04,thang,OK,,20,0,0,0,
+P01_toi_1.jpg,P01,toi,OK,,20,0,0,0,
+P02_toi_2.jpg,P02,toi,OK,,20,0,0,0,
+P03_toi_3.jpg,P03,toi,OK,,20,0,0,0,
+P04_toi_4.jpg,P04,toi,OK,,20,0,0,0,
